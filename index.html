@@ -1,12 +1,41 @@
 <!doctype html>
 <html lang="ja">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=privacy.html">
-  <title>ShotKeep</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>使い方とサポート｜伝票検索（ShotKeep）</title>
+<style>
+:root{color-scheme:light dark;--ink:#163537;--muted:#50686a;--brand:#006460;--line:#d8e3e0;--bg:#fafbf8}
+@media(prefers-color-scheme:dark){:root{--ink:#ecf7f5;--muted:#b4c6c4;--brand:#85e4d8;--line:#35504f;--bg:#102423}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.9 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;line-break:strict;overflow-wrap:anywhere}
+header,main,footer{max-width:44rem;margin:auto;padding:0 1.35rem}
+nav,footer>div{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;padding:1.45rem 0;border-bottom:1px solid var(--line)}
+.brand{font-size:1.13rem;font-weight:700;text-decoration:none;letter-spacing:.045em}a{color:var(--brand);text-underline-offset:.24em}
+h1{font-size:clamp(1.65rem,5vw,2.05rem);line-height:1.4;margin:2.1rem 0 .9rem}
+h2{font-size:1.23rem;line-height:1.5;margin:2rem 0 .5rem}p{margin:.55rem 0}small,.note,footer{color:var(--muted);font-size:.9rem}
+ol{padding-inline-start:1.6rem}li{padding-left:.35rem;margin:.7rem 0}footer>div{border:0;border-top:1px solid var(--line);margin:3rem 0 1rem}
+</style>
 </head>
 <body>
-  <p><a href="privacy.html">ShotKeep プライバシーポリシー</a></p>
-</body>
-</html>
+<header><nav aria-label="メイン"><a class="brand" href="./">伝票検索</a><a href="privacy.html">プライバシーポリシー</a></nav></header>
+<main>
+<h1>使い方とサポート</h1>
+<p>「伝票検索」は、納品書や領収書を撮影して月ごとに整理するiPhone・iPad向けのアプリです。バージョン1.0.4までは「ShotKeep」という名前です。</p>
+<h2>アップデートする方へ</h2>
+<p>アプリを削除せず、そのままアップデートしてください。同じ端末に保存した写真・対象月・コメントを引き続き使えます。保存した伝票が他の端末に自動で同期されることはありません。</p>
+<h2>撮影と検索の手順</h2>
+<ol>
+<li>「伝票を撮る」を押し、初めて使うときはカメラの使用を許可してください。伝票の四隅が入るように撮り、「この写真を保存」を押します。撮影を終えるには「×」を押します。</li>
+<li>バージョン1.1.0以降ではホームで対象月を選び、品名を入力します。「白エビ」と入力すると「白えび」「白海老」も検索できます。「仕入れ先」からさらに絞り込めます。</li>
+<li>過去の伝票は「保存済み写真を見る」から「月別」で対象月を開き、「この月の伝票を仕入れ先・品名で探す」を押します。</li>
+</ol>
+<h2>検索で見つからないとき</h2>
+<p>対象月と仕入れ先の選択を確認し、読み取りの完了を待ってください。手書きや細かい文字は正しく読み取れない場合があります。品名を消し、仕入れ先を「すべて」にして該当の伝票を開くと、読み取り結果を原本と見比べて修正できます。</p>
+<h2>保存・書き出し・復元</h2>
+<p>「保存済み写真を見る」で写真を選び、共有メニューから書き出します。削除した写真は「ゴミ箱を見る」から選んで復元できます。ゴミ箱で完全に削除した写真は復元できません。機種変更やアプリの削除の前には、必要な写真を別の場所に書き出してください。</p>
+<h2 id="contact">お問い合わせ</h2>
+<p><a href="https://github.com/microgram22/shotkeep/issues/new">開発者に不具合・ご要望を送る</a></p>
+<p class="note">GitHubのアカウントが必要です。投稿は公開されます。伝票の画像、取引先名、金額、個人情報は載せず、端末の種類、OSとアプリのバージョン、操作手順をお知らせください。</p>
+</main>
+<footer><div><span>© 2026 takahiro kondo</span><a href="https://apps.apple.com/jp/app/id6762039847">App Storeで見る</a></div></footer>
+</body></html>
